@@ -1,5 +1,5 @@
 {
- "updated": "28.11.2026 15:42",
+ "updated": "29.11.2026 15:56",
  "prices": {
   "0:4": {
    "variants": [
@@ -95,9 +95,9 @@
     },
     {
      "source": "Onliner",
-     "name": "Garmin Forerunner 965 (черный/желтый)",
+     "name": "Garmin Forerunner 965 (белый/серый)",
      "price": 1800.0,
-     "url": "https://catalog.onliner.by/smartwatch/garmin/gmfr965bky"
+     "url": "https://catalog.onliner.by/smartwatch/garmin/gmfr965whtgr"
     }
    ],
    "stats": {
@@ -321,29 +321,29 @@
    "variants": [
     {
      "source": "Onliner",
-     "name": "ARENA Cobra Core Swipe Mirror 003251 330",
-     "price": 269.0,
-     "url": "https://catalog.onliner.by/swimming_goods/arenabackpacks/aren003251330"
+     "name": "ARENA Cobra Swipe 004195 600 (dark smoke/black blue)",
+     "price": 283.0,
+     "url": "https://catalog.onliner.by/swimming_goods/arenabackpacks/aren004195600"
     },
     {
      "source": "Onliner",
-     "name": "ARENA Cobra Ultra Swipe Mirror 002507 310",
-     "price": 310.0,
-     "url": "https://catalog.onliner.by/swimming_goods/arenabackpacks/aren002507310"
+     "name": "ARENA Cobra Ultra Swipe 003929 100 (blue/white/black)",
+     "price": 304.0,
+     "url": "https://catalog.onliner.by/swimming_goods/arenabackpacks/aren003929100"
     }
    ],
    "stats": {
     "overall": {
-     "min": 269.0,
-     "avg": 315.1,
-     "max": 347.0,
+     "min": 283.0,
+     "avg": 309.88,
+     "max": 348.0,
      "count": 8
     },
     "by_source": {
      "Onliner": {
-      "min": 269.0,
-      "avg": 315.1,
-      "max": 347.0,
+      "min": 283.0,
+      "avg": 309.88,
+      "max": 348.0,
       "count": 8
      }
     }
