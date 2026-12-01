@@ -1,5 +1,5 @@
 {
- "updated": "30.11.2026 17:51",
+ "updated": "02.12.2026 01:12",
  "prices": {
   "0:4": {
    "variants": [
@@ -90,28 +90,28 @@
     {
      "source": "Onliner",
      "name": "Garmin Forerunner 965 (черный/серый)",
-     "price": 1800.0,
+     "price": 1808.25,
      "url": "https://catalog.onliner.by/smartwatch/garmin/gmfr965bkgr"
     },
     {
      "source": "Onliner",
      "name": "Garmin Forerunner 965 (белый/серый)",
-     "price": 1800.0,
+     "price": 1808.25,
      "url": "https://catalog.onliner.by/smartwatch/garmin/gmfr965whtgr"
     }
    ],
    "stats": {
     "overall": {
-     "min": 1800.0,
-     "avg": 1800.0,
-     "max": 1800.0,
+     "min": 1808.25,
+     "avg": 1808.25,
+     "max": 1808.25,
      "count": 3
     },
     "by_source": {
      "Onliner": {
-      "min": 1800.0,
-      "avg": 1800.0,
-      "max": 1800.0,
+      "min": 1808.25,
+      "avg": 1808.25,
+      "max": 1808.25,
       "count": 3
      }
     }
@@ -128,22 +128,22 @@
     {
      "source": "Onliner",
      "name": "Polar Vantage V3 (серебристый, с синим силиконовым ремешком)",
-     "price": 2103.96,
+     "price": 2401.45,
      "url": "https://catalog.onliner.by/smartwatch/polarelectro/vantagev3bl"
     }
    ],
    "stats": {
     "overall": {
      "min": 2100.0,
-     "avg": 2102.64,
-     "max": 2103.96,
+     "avg": 2300.97,
+     "max": 2401.45,
      "count": 3
     },
     "by_source": {
      "Onliner": {
       "min": 2100.0,
-      "avg": 2102.64,
-      "max": 2103.96,
+      "avg": 2300.97,
+      "max": 2401.45,
       "count": 3
      }
     }
@@ -270,22 +270,22 @@
     {
      "source": "Onliner",
      "name": "Garmin Edge 540",
-     "price": 1083.24,
+     "price": 1086.23,
      "url": "https://catalog.onliner.by/bikecomp/garmin/0100269431"
     }
    ],
    "stats": {
     "overall": {
-     "min": 1083.24,
-     "avg": 1083.24,
-     "max": 1083.24,
+     "min": 1086.23,
+     "avg": 1086.23,
+     "max": 1086.23,
      "count": 1
     },
     "by_source": {
      "Onliner": {
-      "min": 1083.24,
-      "avg": 1083.24,
-      "max": 1083.24,
+      "min": 1086.23,
+      "avg": 1086.23,
+      "max": 1086.23,
       "count": 1
      }
     }
@@ -321,28 +321,28 @@
    "variants": [
     {
      "source": "Onliner",
-     "name": "ARENA Cobra Swipe 004195 600 (dark smoke/black blue)",
-     "price": 276.26,
-     "url": "https://catalog.onliner.by/swimming_goods/arenabackpacks/aren004195600"
+     "name": "ARENA Cobra Core Swipe 003930 600",
+     "price": 253.9,
+     "url": "https://catalog.onliner.by/swimming_goods/arenabackpacks/aren003930600"
     },
     {
      "source": "Onliner",
-     "name": "ARENA Cobra Swipe Mirror 004196 550 (черный)",
-     "price": 296.82,
-     "url": "https://catalog.onliner.by/swimming_goods/arenabackpacks/aren4196550"
+     "name": "ARENA Cobra Core Swipe Mirror 003251 350",
+     "price": 270.0,
+     "url": "https://catalog.onliner.by/swimming_goods/arenabackpacks/aren003251350"
     }
    ],
    "stats": {
     "overall": {
-     "min": 276.26,
-     "avg": 307.89,
+     "min": 253.9,
+     "avg": 296.62,
      "max": 349.0,
      "count": 8
     },
     "by_source": {
      "Onliner": {
-      "min": 276.26,
-      "avg": 307.89,
+      "min": 253.9,
+      "avg": 296.62,
       "max": 349.0,
       "count": 8
      }
@@ -386,22 +386,48 @@
     {
      "source": "Onliner",
      "name": "Bradex Роллер SF 0283",
-     "price": 60.69,
+     "price": 54.97,
      "url": "https://catalog.onliner.by/yoga_mat/bradex/bradsf0283"
     }
    ],
    "stats": {
     "overall": {
-     "min": 60.69,
-     "avg": 60.69,
-     "max": 60.69,
+     "min": 54.97,
+     "avg": 54.97,
+     "max": 54.97,
      "count": 1
     },
     "by_source": {
      "Onliner": {
-      "min": 60.69,
-      "avg": 60.69,
-      "max": 60.69,
+      "min": 54.97,
+      "avg": 54.97,
+      "max": 54.97,
+      "count": 1
+     }
+    }
+   }
+  },
+  "9:4": {
+   "variants": [
+    {
+     "source": "Onliner",
+     "name": "Bros Липкий пояс для деревьев 385 (5 м)",
+     "price": 23.0,
+     "url": "https://catalog.onliner.by/insect_protect/bros/3855bros"
+    }
+   ],
+   "stats": {
+    "overall": {
+     "min": 23.0,
+     "avg": 23.0,
+     "max": 23.0,
+     "count": 1
+    },
+    "by_source": {
+     "Onliner": {
+      "min": 23.0,
+      "avg": 23.0,
+      "max": 23.0,
       "count": 1
      }
     }
