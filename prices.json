@@ -1,5 +1,5 @@
 {
- "updated": "02.12.2026 01:12",
+ "updated": "03.12.2026 06:25",
  "prices": {
   "0:4": {
    "variants": [
@@ -90,28 +90,28 @@
     {
      "source": "Onliner",
      "name": "Garmin Forerunner 965 (черный/серый)",
-     "price": 1808.25,
+     "price": 1812.37,
      "url": "https://catalog.onliner.by/smartwatch/garmin/gmfr965bkgr"
     },
     {
      "source": "Onliner",
-     "name": "Garmin Forerunner 965 (белый/серый)",
-     "price": 1808.25,
-     "url": "https://catalog.onliner.by/smartwatch/garmin/gmfr965whtgr"
+     "name": "Garmin Forerunner 965 (черный/желтый)",
+     "price": 1812.37,
+     "url": "https://catalog.onliner.by/smartwatch/garmin/gmfr965bky"
     }
    ],
    "stats": {
     "overall": {
-     "min": 1808.25,
-     "avg": 1808.25,
-     "max": 1808.25,
+     "min": 1812.37,
+     "avg": 1812.37,
+     "max": 1812.37,
      "count": 3
     },
     "by_source": {
      "Onliner": {
-      "min": 1808.25,
-      "avg": 1808.25,
-      "max": 1808.25,
+      "min": 1812.37,
+      "avg": 1812.37,
+      "max": 1812.37,
       "count": 3
      }
     }
@@ -128,22 +128,22 @@
     {
      "source": "Onliner",
      "name": "Polar Vantage V3 (серебристый, с синим силиконовым ремешком)",
-     "price": 2401.45,
+     "price": 2404.68,
      "url": "https://catalog.onliner.by/smartwatch/polarelectro/vantagev3bl"
     }
    ],
    "stats": {
     "overall": {
      "min": 2100.0,
-     "avg": 2300.97,
-     "max": 2401.45,
+     "avg": 2308.48,
+     "max": 2420.77,
      "count": 3
     },
     "by_source": {
      "Onliner": {
       "min": 2100.0,
-      "avg": 2300.97,
-      "max": 2401.45,
+      "avg": 2308.48,
+      "max": 2420.77,
       "count": 3
      }
     }
@@ -154,7 +154,7 @@
     {
      "source": "Onliner",
      "name": "Garmin Fenix 7 Pro Solar (сланцево-серый/черный)",
-     "price": 2608.47,
+     "price": 2716.76,
      "url": "https://catalog.onliner.by/smartwatch/garmin/0100277801"
     },
     {
@@ -166,15 +166,15 @@
    ],
    "stats": {
     "overall": {
-     "min": 2608.47,
-     "avg": 3234.62,
+     "min": 2716.76,
+     "avg": 3261.69,
      "max": 3850.0,
      "count": 4
     },
     "by_source": {
      "Onliner": {
-      "min": 2608.47,
-      "avg": 3234.62,
+      "min": 2716.76,
+      "avg": 3261.69,
       "max": 3850.0,
       "count": 4
      }
@@ -327,23 +327,23 @@
     },
     {
      "source": "Onliner",
-     "name": "ARENA Cobra Core Swipe Mirror 003251 350",
-     "price": 270.0,
-     "url": "https://catalog.onliner.by/swimming_goods/arenabackpacks/aren003251350"
+     "name": "ARENA Cobra Ultra Swipe Mirror 002507 350",
+     "price": 259.0,
+     "url": "https://catalog.onliner.by/swimming_goods/arenabackpacks/aren002507350"
     }
    ],
    "stats": {
     "overall": {
      "min": 253.9,
-     "avg": 296.62,
-     "max": 349.0,
+     "avg": 290.04,
+     "max": 348.0,
      "count": 8
     },
     "by_source": {
      "Onliner": {
       "min": 253.9,
-      "avg": 296.62,
-      "max": 349.0,
+      "avg": 290.04,
+      "max": 348.0,
       "count": 8
      }
     }
@@ -359,9 +359,9 @@
     },
     {
      "source": "Onliner",
-     "name": "Oakley Meta HSTN S51 OW8002 (F Black, L Prizm Black Polarized)",
+     "name": "Oakley Meta HSTN S51 OW8002 (F Brown Smoke, L Prizm Deep Water Polarized)",
      "price": 1940.0,
-     "url": "https://catalog.onliner.by/virtualreality/oakley/ow80028002035122"
+     "url": "https://catalog.onliner.by/virtualreality/oakley/ow80028002065122"
     }
    ],
    "stats": {
@@ -412,22 +412,22 @@
     {
      "source": "Onliner",
      "name": "Bros Липкий пояс для деревьев 385 (5 м)",
-     "price": 23.0,
+     "price": 20.0,
      "url": "https://catalog.onliner.by/insect_protect/bros/3855bros"
     }
    ],
    "stats": {
     "overall": {
-     "min": 23.0,
-     "avg": 23.0,
-     "max": 23.0,
+     "min": 20.0,
+     "avg": 20.0,
+     "max": 20.0,
      "count": 1
     },
     "by_source": {
      "Onliner": {
-      "min": 23.0,
-      "avg": 23.0,
-      "max": 23.0,
+      "min": 20.0,
+      "avg": 20.0,
+      "max": 20.0,
       "count": 1
      }
     }
