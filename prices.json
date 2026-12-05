@@ -1,27 +1,27 @@
 {
- "updated": "04.12.2026 07:59",
+ "updated": "05.12.2026 15:55",
  "prices": {
   "0:4": {
    "variants": [
     {
      "source": "Onliner",
      "name": "Apple Watch Nike Series 7 41 мм (звездный свет/чистая платина, черный)",
-     "price": 870.0,
+     "price": 860.0,
      "url": "https://catalog.onliner.by/smartwatch/apple/mkn33"
     }
    ],
    "stats": {
     "overall": {
-     "min": 870.0,
-     "avg": 870.0,
-     "max": 870.0,
+     "min": 860.0,
+     "avg": 860.0,
+     "max": 860.0,
      "count": 1
     },
     "by_source": {
      "Onliner": {
-      "min": 870.0,
-      "avg": 870.0,
-      "max": 870.0,
+      "min": 860.0,
+      "avg": 860.0,
+      "max": 860.0,
       "count": 1
      }
     }
@@ -128,22 +128,22 @@
     {
      "source": "Onliner",
      "name": "Polar Vantage V3 (серебристый, с синим силиконовым ремешком)",
-     "price": 2404.68,
+     "price": 2420.77,
      "url": "https://catalog.onliner.by/smartwatch/polarelectro/vantagev3bl"
     }
    ],
    "stats": {
     "overall": {
      "min": 2100.0,
-     "avg": 2308.48,
-     "max": 2420.77,
+     "avg": 2314.92,
+     "max": 2423.99,
      "count": 3
     },
     "by_source": {
      "Onliner": {
       "min": 2100.0,
-      "avg": 2308.48,
-      "max": 2420.77,
+      "avg": 2314.92,
+      "max": 2423.99,
       "count": 3
      }
     }
@@ -270,22 +270,22 @@
     {
      "source": "Onliner",
      "name": "Garmin Edge 540",
-     "price": 1083.47,
+     "price": 831.48,
      "url": "https://catalog.onliner.by/bikecomp/garmin/0100269431"
     }
    ],
    "stats": {
     "overall": {
-     "min": 1083.47,
-     "avg": 1083.47,
-     "max": 1083.47,
+     "min": 831.48,
+     "avg": 831.48,
+     "max": 831.48,
      "count": 1
     },
     "by_source": {
      "Onliner": {
-      "min": 1083.47,
-      "avg": 1083.47,
-      "max": 1083.47,
+      "min": 831.48,
+      "avg": 831.48,
+      "max": 831.48,
       "count": 1
      }
     }
@@ -322,22 +322,22 @@
     {
      "source": "Onliner",
      "name": "Funko Очень странные дела: Одиннадцать в гидрокостюме 90290",
-     "price": 147.31,
+     "price": 138.39,
      "url": "https://catalog.onliner.by/robots/funko/funk90290"
     }
    ],
    "stats": {
     "overall": {
-     "min": 147.31,
-     "avg": 147.31,
-     "max": 147.31,
+     "min": 138.39,
+     "avg": 138.39,
+     "max": 138.39,
      "count": 1
     },
     "by_source": {
      "Onliner": {
-      "min": 147.31,
-      "avg": 147.31,
-      "max": 147.31,
+      "min": 138.39,
+      "avg": 138.39,
+      "max": 138.39,
       "count": 1
      }
     }
@@ -361,14 +361,14 @@
    "stats": {
     "overall": {
      "min": 259.0,
-     "avg": 295.68,
+     "avg": 296.55,
      "max": 348.0,
      "count": 8
     },
     "by_source": {
      "Onliner": {
       "min": 259.0,
-      "avg": 295.68,
+      "avg": 296.55,
       "max": 348.0,
       "count": 8
      }
@@ -393,15 +393,15 @@
    "stats": {
     "overall": {
      "min": 1499.0,
-     "avg": 2026.25,
-     "max": 2670.97,
+     "avg": 1940.3,
+     "max": 2180.0,
      "count": 8
     },
     "by_source": {
      "Onliner": {
       "min": 1499.0,
-      "avg": 2026.25,
-      "max": 2670.97,
+      "avg": 1940.3,
+      "max": 2180.0,
       "count": 8
      }
     }
