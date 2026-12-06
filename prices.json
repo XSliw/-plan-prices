@@ -1,5 +1,5 @@
 {
- "updated": "05.12.2026 15:55",
+ "updated": "06.12.2026 15:52",
  "prices": {
   "0:4": {
    "variants": [
@@ -270,22 +270,22 @@
     {
      "source": "Onliner",
      "name": "Garmin Edge 540",
-     "price": 831.48,
+     "price": 943.8,
      "url": "https://catalog.onliner.by/bikecomp/garmin/0100269431"
     }
    ],
    "stats": {
     "overall": {
-     "min": 831.48,
-     "avg": 831.48,
-     "max": 831.48,
+     "min": 943.8,
+     "avg": 943.8,
+     "max": 943.8,
      "count": 1
     },
     "by_source": {
      "Onliner": {
-      "min": 831.48,
-      "avg": 831.48,
-      "max": 831.48,
+      "min": 943.8,
+      "avg": 943.8,
+      "max": 943.8,
       "count": 1
      }
     }
@@ -361,14 +361,14 @@
    "stats": {
     "overall": {
      "min": 259.0,
-     "avg": 296.55,
+     "avg": 297.62,
      "max": 348.0,
      "count": 8
     },
     "by_source": {
      "Onliner": {
       "min": 259.0,
-      "avg": 296.55,
+      "avg": 297.62,
       "max": 348.0,
       "count": 8
      }
@@ -393,14 +393,14 @@
    "stats": {
     "overall": {
      "min": 1499.0,
-     "avg": 1940.3,
+     "avg": 1964.88,
      "max": 2180.0,
      "count": 8
     },
     "by_source": {
      "Onliner": {
       "min": 1499.0,
-      "avg": 1940.3,
+      "avg": 1964.88,
       "max": 2180.0,
       "count": 8
      }
