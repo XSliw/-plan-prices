@@ -1,5 +1,5 @@
 {
- "updated": "08.12.2026 18:09",
+ "updated": "09.12.2026 20:39",
  "prices": {
   "0:4": {
    "variants": [
@@ -128,22 +128,22 @@
     {
      "source": "Onliner",
      "name": "Polar Vantage V3 (серебристый, с синим силиконовым ремешком)",
-     "price": 2407.9,
+     "price": 2411.11,
      "url": "https://catalog.onliner.by/smartwatch/polarelectro/vantagev3bl"
     }
    ],
    "stats": {
     "overall": {
      "min": 2100.0,
-     "avg": 2312.77,
-     "max": 2430.42,
+     "avg": 2308.48,
+     "max": 2414.33,
      "count": 3
     },
     "by_source": {
      "Onliner": {
       "min": 2100.0,
-      "avg": 2312.77,
-      "max": 2430.42,
+      "avg": 2308.48,
+      "max": 2414.33,
       "count": 3
      }
     }
@@ -237,15 +237,15 @@
    "variants": [
     {
      "source": "Onliner",
-     "name": "Tacx Neo 2T Smart Trainer",
-     "price": 5999.0,
-     "url": "https://catalog.onliner.by/velosimulator/tacx/t287561"
-    },
-    {
-     "source": "Onliner",
      "name": "Garmin Tacx NEO 2T with Zwift Cog and Click",
      "price": 5999.0,
      "url": "https://catalog.onliner.by/velosimulator/garmin/0100479160"
+    },
+    {
+     "source": "Onliner",
+     "name": "Tacx Neo 2T Smart Trainer",
+     "price": 5999.0,
+     "url": "https://catalog.onliner.by/velosimulator/tacx/t287561"
     }
    ],
    "stats": {
@@ -270,22 +270,22 @@
     {
      "source": "Onliner",
      "name": "Garmin Edge 540",
-     "price": 944.87,
+     "price": 965.0,
      "url": "https://catalog.onliner.by/bikecomp/garmin/0100269431"
     }
    ],
    "stats": {
     "overall": {
-     "min": 944.87,
-     "avg": 944.87,
-     "max": 944.87,
+     "min": 965.0,
+     "avg": 965.0,
+     "max": 965.0,
      "count": 1
     },
     "by_source": {
      "Onliner": {
-      "min": 944.87,
-      "avg": 944.87,
-      "max": 944.87,
+      "min": 965.0,
+      "avg": 965.0,
+      "max": 965.0,
       "count": 1
      }
     }
@@ -393,15 +393,15 @@
    "stats": {
     "overall": {
      "min": 1499.0,
-     "avg": 2004.88,
-     "max": 2180.0,
+     "avg": 2018.5,
+     "max": 2289.0,
      "count": 8
     },
     "by_source": {
      "Onliner": {
       "min": 1499.0,
-      "avg": 2004.88,
-      "max": 2180.0,
+      "avg": 2018.5,
+      "max": 2289.0,
       "count": 8
      }
     }
