@@ -1,5 +1,5 @@
 {
- "updated": "11.12.2026 23:25",
+ "updated": "12.12.2026 22:16",
  "prices": {
   "0:4": {
    "variants": [
@@ -128,22 +128,22 @@
     {
      "source": "Onliner",
      "name": "Polar Vantage V3 (серебристый, с серым силиконовым ремешком)",
-     "price": 2425.47,
+     "price": 2438.47,
      "url": "https://catalog.onliner.by/smartwatch/polarelectro/vantagev3gr"
     }
    ],
    "stats": {
     "overall": {
      "min": 2100.0,
-     "avg": 2326.73,
-     "max": 2454.72,
+     "avg": 2340.6,
+     "max": 2483.32,
      "count": 3
     },
     "by_source": {
      "Onliner": {
       "min": 2100.0,
-      "avg": 2326.73,
-      "max": 2454.72,
+      "avg": 2340.6,
+      "max": 2483.32,
       "count": 3
      }
     }
@@ -322,22 +322,22 @@
     {
      "source": "Onliner",
      "name": "Funko Очень странные дела: Одиннадцать в гидрокостюме 90290",
-     "price": 141.33,
+     "price": 138.03,
      "url": "https://catalog.onliner.by/robots/funko/funk90290"
     }
    ],
    "stats": {
     "overall": {
-     "min": 141.33,
-     "avg": 141.33,
-     "max": 141.33,
+     "min": 138.03,
+     "avg": 138.03,
+     "max": 138.03,
      "count": 1
     },
     "by_source": {
      "Onliner": {
-      "min": 141.33,
-      "avg": 141.33,
-      "max": 141.33,
+      "min": 138.03,
+      "avg": 138.03,
+      "max": 138.03,
       "count": 1
      }
     }
@@ -347,29 +347,29 @@
    "variants": [
     {
      "source": "Onliner",
-     "name": "ARENA Cobra Ultra Swipe Mirror 002507 350",
-     "price": 259.0,
-     "url": "https://catalog.onliner.by/swimming_goods/arenabackpacks/aren002507350"
+     "name": "ARENA Cobra Core Swipe 003930 700",
+     "price": 239.71,
+     "url": "https://catalog.onliner.by/swimming_goods/arenabackpacks/aren003930700"
     },
     {
      "source": "Onliner",
-     "name": "ARENA Cobra Ultra Swipe Mirror 002507 370",
+     "name": "ARENA Cobra Ultra Swipe Mirror 002507 350",
      "price": 259.0,
-     "url": "https://catalog.onliner.by/swimming_goods/arenabackpacks/aren002507370"
+     "url": "https://catalog.onliner.by/swimming_goods/arenabackpacks/aren002507350"
     }
    ],
    "stats": {
     "overall": {
-     "min": 259.0,
-     "avg": 296.73,
-     "max": 348.0,
+     "min": 239.71,
+     "avg": 271.98,
+     "max": 327.0,
      "count": 8
     },
     "by_source": {
      "Onliner": {
-      "min": 259.0,
-      "avg": 296.73,
-      "max": 348.0,
+      "min": 239.71,
+      "avg": 271.98,
+      "max": 327.0,
       "count": 8
      }
     }
