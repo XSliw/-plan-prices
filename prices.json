@@ -1,5 +1,5 @@
 {
- "updated": "12.12.2026 22:16",
+ "updated": "13.12.2026 21:48",
  "prices": {
   "0:4": {
    "variants": [
@@ -128,22 +128,22 @@
     {
      "source": "Onliner",
      "name": "Polar Vantage V3 (серебристый, с серым силиконовым ремешком)",
-     "price": 2438.47,
+     "price": 2461.23,
      "url": "https://catalog.onliner.by/smartwatch/polarelectro/vantagev3gr"
     }
    ],
    "stats": {
     "overall": {
      "min": 2100.0,
-     "avg": 2340.6,
-     "max": 2483.32,
+     "avg": 2362.38,
+     "max": 2525.9,
      "count": 3
     },
     "by_source": {
      "Onliner": {
       "min": 2100.0,
-      "avg": 2340.6,
-      "max": 2483.32,
+      "avg": 2362.38,
+      "max": 2525.9,
       "count": 3
      }
     }
@@ -428,6 +428,32 @@
       "min": 54.0,
       "avg": 54.0,
       "max": 54.0,
+      "count": 1
+     }
+    }
+   }
+  },
+  "10:1": {
+   "variants": [
+    {
+     "source": "Onliner",
+     "name": "1WIN Моногидрат (200г, без вкуса)",
+     "price": 29.0,
+     "url": "https://catalog.onliner.by/creatine/1win/1winmono200"
+    }
+   ],
+   "stats": {
+    "overall": {
+     "min": 29.0,
+     "avg": 29.0,
+     "max": 29.0,
+     "count": 1
+    },
+    "by_source": {
+     "Onliner": {
+      "min": 29.0,
+      "avg": 29.0,
+      "max": 29.0,
       "count": 1
      }
     }
