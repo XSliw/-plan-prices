@@ -1,32 +1,6 @@
 {
- "updated": "13.12.2026 21:48",
+ "updated": "14.12.2026 23:22",
  "prices": {
-  "0:4": {
-   "variants": [
-    {
-     "source": "Onliner",
-     "name": "Apple Watch Nike Series 7 41 мм (звездный свет/чистая платина, черный)",
-     "price": 860.0,
-     "url": "https://catalog.onliner.by/smartwatch/apple/mkn33"
-    }
-   ],
-   "stats": {
-    "overall": {
-     "min": 860.0,
-     "avg": 860.0,
-     "max": 860.0,
-     "count": 1
-    },
-    "by_source": {
-     "Onliner": {
-      "min": 860.0,
-      "avg": 860.0,
-      "max": 860.0,
-      "count": 1
-     }
-    }
-   }
-  },
   "1:0": {
    "variants": [
     {
@@ -124,27 +98,21 @@
      "name": "Polar Vantage V3 (черный, с черным силиконовым ремешком)",
      "price": 2100.0,
      "url": "https://catalog.onliner.by/smartwatch/polarelectro/vantagev3bk"
-    },
-    {
-     "source": "Onliner",
-     "name": "Polar Vantage V3 (серебристый, с серым силиконовым ремешком)",
-     "price": 2461.23,
-     "url": "https://catalog.onliner.by/smartwatch/polarelectro/vantagev3gr"
     }
    ],
    "stats": {
     "overall": {
      "min": 2100.0,
-     "avg": 2362.38,
-     "max": 2525.9,
-     "count": 3
+     "avg": 2100.0,
+     "max": 2100.0,
+     "count": 1
     },
     "by_source": {
      "Onliner": {
       "min": 2100.0,
-      "avg": 2362.38,
-      "max": 2525.9,
-      "count": 3
+      "avg": 2100.0,
+      "max": 2100.0,
+      "count": 1
      }
     }
    }
@@ -322,22 +290,22 @@
     {
      "source": "Onliner",
      "name": "Funko Очень странные дела: Одиннадцать в гидрокостюме 90290",
-     "price": 138.03,
+     "price": 134.97,
      "url": "https://catalog.onliner.by/robots/funko/funk90290"
     }
    ],
    "stats": {
     "overall": {
-     "min": 138.03,
-     "avg": 138.03,
-     "max": 138.03,
+     "min": 134.97,
+     "avg": 134.97,
+     "max": 134.97,
      "count": 1
     },
     "by_source": {
      "Onliner": {
-      "min": 138.03,
-      "avg": 138.03,
-      "max": 138.03,
+      "min": 134.97,
+      "avg": 134.97,
+      "max": 134.97,
       "count": 1
      }
     }
@@ -348,7 +316,7 @@
     {
      "source": "Onliner",
      "name": "ARENA Cobra Core Swipe 003930 700",
-     "price": 239.71,
+     "price": 249.0,
      "url": "https://catalog.onliner.by/swimming_goods/arenabackpacks/aren003930700"
     },
     {
@@ -360,15 +328,15 @@
    ],
    "stats": {
     "overall": {
-     "min": 239.71,
-     "avg": 271.98,
+     "min": 249.0,
+     "avg": 276.88,
      "max": 327.0,
      "count": 8
     },
     "by_source": {
      "Onliner": {
-      "min": 239.71,
-      "avg": 271.98,
+      "min": 249.0,
+      "avg": 276.88,
       "max": 327.0,
       "count": 8
      }
@@ -385,23 +353,23 @@
     },
     {
      "source": "Onliner",
-     "name": "Oakley Meta HSTN S51 OW8002 (F Black, L Clear)",
-     "price": 1860.0,
-     "url": "https://catalog.onliner.by/virtualreality/oakley/ow80028002075122"
+     "name": "Oakley Meta HSTN S51 OW8002 (F Brown Smoke, L Prizm Deep Water Polarized)",
+     "price": 1940.0,
+     "url": "https://catalog.onliner.by/virtualreality/oakley/ow80028002065122"
     }
    ],
    "stats": {
     "overall": {
      "min": 1740.0,
-     "avg": 1995.0,
-     "max": 2180.0,
+     "avg": 2076.38,
+     "max": 2271.0,
      "count": 8
     },
     "by_source": {
      "Onliner": {
       "min": 1740.0,
-      "avg": 1995.0,
-      "max": 2180.0,
+      "avg": 2076.38,
+      "max": 2271.0,
       "count": 8
      }
     }
