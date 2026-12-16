@@ -1,5 +1,5 @@
 {
- "updated": "14.12.2026 23:22",
+ "updated": "16.12.2026 03:03",
  "prices": {
   "1:0": {
    "variants": [
@@ -69,9 +69,9 @@
     },
     {
      "source": "Onliner",
-     "name": "Garmin Forerunner 965 (черный/желтый)",
+     "name": "Garmin Forerunner 965 (белый/серый)",
      "price": 1990.0,
-     "url": "https://catalog.onliner.by/smartwatch/garmin/gmfr965bky"
+     "url": "https://catalog.onliner.by/smartwatch/garmin/gmfr965whtgr"
     }
    ],
    "stats": {
@@ -329,15 +329,15 @@
    "stats": {
     "overall": {
      "min": 249.0,
-     "avg": 276.88,
-     "max": 327.0,
+     "avg": 275.25,
+     "max": 314.0,
      "count": 8
     },
     "by_source": {
      "Onliner": {
       "min": 249.0,
-      "avg": 276.88,
-      "max": 327.0,
+      "avg": 275.25,
+      "max": 314.0,
       "count": 8
      }
     }
@@ -361,15 +361,15 @@
    "stats": {
     "overall": {
      "min": 1740.0,
-     "avg": 2076.38,
-     "max": 2271.0,
+     "avg": 2062.75,
+     "max": 2282.0,
      "count": 8
     },
     "by_source": {
      "Onliner": {
       "min": 1740.0,
-      "avg": 2076.38,
-      "max": 2271.0,
+      "avg": 2062.75,
+      "max": 2282.0,
       "count": 8
      }
     }
@@ -380,22 +380,22 @@
     {
      "source": "Onliner",
      "name": "Bradex Роллер SF 0283",
-     "price": 54.0,
+     "price": 54.95,
      "url": "https://catalog.onliner.by/yoga_mat/bradex/bradsf0283"
     }
    ],
    "stats": {
     "overall": {
-     "min": 54.0,
-     "avg": 54.0,
-     "max": 54.0,
+     "min": 54.95,
+     "avg": 54.95,
+     "max": 54.95,
      "count": 1
     },
     "by_source": {
      "Onliner": {
-      "min": 54.0,
-      "avg": 54.0,
-      "max": 54.0,
+      "min": 54.95,
+      "avg": 54.95,
+      "max": 54.95,
       "count": 1
      }
     }
@@ -406,22 +406,22 @@
     {
      "source": "Onliner",
      "name": "1WIN Моногидрат (200г, без вкуса)",
-     "price": 29.0,
+     "price": 28.0,
      "url": "https://catalog.onliner.by/creatine/1win/1winmono200"
     }
    ],
    "stats": {
     "overall": {
-     "min": 29.0,
-     "avg": 29.0,
-     "max": 29.0,
+     "min": 28.0,
+     "avg": 28.0,
+     "max": 28.0,
      "count": 1
     },
     "by_source": {
      "Onliner": {
-      "min": 29.0,
-      "avg": 29.0,
-      "max": 29.0,
+      "min": 28.0,
+      "avg": 28.0,
+      "max": 28.0,
       "count": 1
      }
     }
@@ -445,15 +445,15 @@
    "stats": {
     "overall": {
      "min": 19.0,
-     "avg": 32.12,
-     "max": 42.5,
+     "avg": 32.0,
+     "max": 42.0,
      "count": 4
     },
     "by_source": {
      "Onliner": {
       "min": 19.0,
-      "avg": 32.12,
-      "max": 42.5,
+      "avg": 32.0,
+      "max": 42.0,
       "count": 4
      }
     }
