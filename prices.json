@@ -1,5 +1,5 @@
 {
- "updated": "17.12.2026 13:48",
+ "updated": "18.12.2026 13:19",
  "prices": {
   "1:0": {
    "variants": [
@@ -31,28 +31,28 @@
    "variants": [
     {
      "source": "Onliner",
-     "name": "Garmin Forerunner 265 (белый камень/синий)",
-     "price": 1570.0,
-     "url": "https://catalog.onliner.by/smartwatch/garmin/g0100281011"
+     "name": "Garmin Forerunner 265 (черный/пудрово-серый)",
+     "price": 1450.0,
+     "url": "https://catalog.onliner.by/smartwatch/garmin/g0100281010"
     },
     {
      "source": "Onliner",
-     "name": "Garmin Forerunner 265 (черный/пудрово-серый)",
-     "price": 1655.98,
-     "url": "https://catalog.onliner.by/smartwatch/garmin/g0100281010"
+     "name": "Garmin Forerunner 265 (белый камень/синий)",
+     "price": 1570.0,
+     "url": "https://catalog.onliner.by/smartwatch/garmin/g0100281011"
     }
    ],
    "stats": {
     "overall": {
-     "min": 1570.0,
-     "avg": 1631.99,
+     "min": 1450.0,
+     "avg": 1563.33,
      "max": 1670.0,
      "count": 3
     },
     "by_source": {
      "Onliner": {
-      "min": 1570.0,
-      "avg": 1631.99,
+      "min": 1450.0,
+      "avg": 1563.33,
       "max": 1670.0,
       "count": 3
      }
@@ -63,9 +63,9 @@
    "variants": [
     {
      "source": "Onliner",
-     "name": "Garmin Forerunner 965 (черный/серый)",
+     "name": "Garmin Forerunner 965 (черный/желтый)",
      "price": 1990.0,
-     "url": "https://catalog.onliner.by/smartwatch/garmin/gmfr965bkgr"
+     "url": "https://catalog.onliner.by/smartwatch/garmin/gmfr965bky"
     },
     {
      "source": "Onliner",
@@ -77,15 +77,15 @@
    "stats": {
     "overall": {
      "min": 1990.0,
-     "avg": 1990.0,
-     "max": 1990.0,
+     "avg": 1995.71,
+     "max": 2007.13,
      "count": 3
     },
     "by_source": {
      "Onliner": {
       "min": 1990.0,
-      "avg": 1990.0,
-      "max": 1990.0,
+      "avg": 1995.71,
+      "max": 2007.13,
       "count": 3
      }
     }
@@ -323,15 +323,15 @@
    "stats": {
     "overall": {
      "min": 259.0,
-     "avg": 282.05,
-     "max": 314.89,
+     "avg": 281.94,
+     "max": 314.0,
      "count": 8
     },
     "by_source": {
      "Onliner": {
       "min": 259.0,
-      "avg": 282.05,
-      "max": 314.89,
+      "avg": 281.94,
+      "max": 314.0,
       "count": 8
      }
     }
@@ -355,15 +355,15 @@
    "stats": {
     "overall": {
      "min": 1740.0,
-     "avg": 2063.0,
-     "max": 2284.0,
+     "avg": 2063.12,
+     "max": 2285.0,
      "count": 8
     },
     "by_source": {
      "Onliner": {
       "min": 1740.0,
-      "avg": 2063.0,
-      "max": 2284.0,
+      "avg": 2063.12,
+      "max": 2285.0,
       "count": 8
      }
     }
@@ -395,32 +395,6 @@
     }
    }
   },
-  "10:1": {
-   "variants": [
-    {
-     "source": "Onliner",
-     "name": "1WIN Моногидрат (200г, без вкуса)",
-     "price": 27.0,
-     "url": "https://catalog.onliner.by/creatine/1win/1winmono200"
-    }
-   ],
-   "stats": {
-    "overall": {
-     "min": 27.0,
-     "avg": 27.0,
-     "max": 27.0,
-     "count": 1
-    },
-    "by_source": {
-     "Onliner": {
-      "min": 27.0,
-      "avg": 27.0,
-      "max": 27.0,
-      "count": 1
-     }
-    }
-   }
-  },
   "10:2": {
    "variants": [
     {
@@ -439,15 +413,15 @@
    "stats": {
     "overall": {
      "min": 19.0,
-     "avg": 32.0,
-     "max": 42.0,
+     "avg": 32.12,
+     "max": 42.5,
      "count": 4
     },
     "by_source": {
      "Onliner": {
       "min": 19.0,
-      "avg": 32.0,
-      "max": 42.0,
+      "avg": 32.12,
+      "max": 42.5,
       "count": 4
      }
     }
