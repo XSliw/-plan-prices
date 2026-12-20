@@ -1,5 +1,5 @@
 {
- "updated": "19.12.2026 12:52",
+ "updated": "20.12.2026 12:55",
  "prices": {
   "1:0": {
    "variants": [
@@ -148,22 +148,22 @@
     {
      "source": "Onliner",
      "name": "Polar H10 (черный)",
-     "price": 360.0,
+     "price": 350.0,
      "url": "https://catalog.onliner.by/heart_rate/polarpaper/polarh10"
     }
    ],
    "stats": {
     "overall": {
-     "min": 360.0,
-     "avg": 360.0,
-     "max": 360.0,
+     "min": 350.0,
+     "avg": 350.0,
+     "max": 350.0,
      "count": 1
     },
     "by_source": {
      "Onliner": {
-      "min": 360.0,
-      "avg": 360.0,
-      "max": 360.0,
+      "min": 350.0,
+      "avg": 350.0,
+      "max": 350.0,
       "count": 1
      }
     }
@@ -199,15 +199,15 @@
    "variants": [
     {
      "source": "Onliner",
-     "name": "Tacx Neo 2T Smart Trainer",
-     "price": 5999.0,
-     "url": "https://catalog.onliner.by/velosimulator/tacx/t287561"
-    },
-    {
-     "source": "Onliner",
      "name": "Garmin Tacx NEO 2T with Zwift Cog and Click",
      "price": 5999.0,
      "url": "https://catalog.onliner.by/velosimulator/garmin/0100479160"
+    },
+    {
+     "source": "Onliner",
+     "name": "Tacx Neo 2T Smart Trainer",
+     "price": 5999.0,
+     "url": "https://catalog.onliner.by/velosimulator/tacx/t287561"
     }
    ],
    "stats": {
@@ -355,14 +355,14 @@
    "stats": {
     "overall": {
      "min": 1740.0,
-     "avg": 2063.12,
+     "avg": 2048.12,
      "max": 2285.0,
      "count": 8
     },
     "by_source": {
      "Onliner": {
       "min": 1740.0,
-      "avg": 2063.12,
+      "avg": 2048.12,
       "max": 2285.0,
       "count": 8
      }
@@ -374,22 +374,22 @@
     {
      "source": "Onliner",
      "name": "Bradex Роллер SF 0283",
-     "price": 54.95,
+     "price": 54.97,
      "url": "https://catalog.onliner.by/yoga_mat/bradex/bradsf0283"
     }
    ],
    "stats": {
     "overall": {
-     "min": 54.95,
-     "avg": 54.95,
-     "max": 54.95,
+     "min": 54.97,
+     "avg": 54.97,
+     "max": 54.97,
      "count": 1
     },
     "by_source": {
      "Onliner": {
-      "min": 54.95,
-      "avg": 54.95,
-      "max": 54.95,
+      "min": 54.97,
+      "avg": 54.97,
+      "max": 54.97,
       "count": 1
      }
     }
@@ -416,6 +416,32 @@
       "min": 20.0,
       "avg": 20.0,
       "max": 20.0,
+      "count": 1
+     }
+    }
+   }
+  },
+  "10:1": {
+   "variants": [
+    {
+     "source": "Onliner",
+     "name": "1WIN Моногидрат (200г, без вкуса)",
+     "price": 25.0,
+     "url": "https://catalog.onliner.by/creatine/1win/1winmono200"
+    }
+   ],
+   "stats": {
+    "overall": {
+     "min": 25.0,
+     "avg": 25.0,
+     "max": 25.0,
+     "count": 1
+    },
+    "by_source": {
+     "Onliner": {
+      "min": 25.0,
+      "avg": 25.0,
+      "max": 25.0,
       "count": 1
      }
     }
