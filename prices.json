@@ -1,5 +1,5 @@
 {
- "updated": "20.12.2026 12:55",
+ "updated": "21.12.2026 14:31",
  "prices": {
   "1:0": {
    "variants": [
@@ -31,29 +31,29 @@
    "variants": [
     {
      "source": "Onliner",
-     "name": "Garmin Forerunner 265 (черный/пудрово-серый)",
-     "price": 1400.0,
-     "url": "https://catalog.onliner.by/smartwatch/garmin/g0100281010"
+     "name": "Garmin Forerunner 265 (морская волна/черный)",
+     "price": 1375.08,
+     "url": "https://catalog.onliner.by/smartwatch/garmin/g0100281012"
     },
     {
      "source": "Onliner",
-     "name": "Garmin Forerunner 265 (белый камень/синий)",
-     "price": 1570.0,
-     "url": "https://catalog.onliner.by/smartwatch/garmin/g0100281011"
+     "name": "Garmin Forerunner 265 (черный/пудрово-серый)",
+     "price": 1400.0,
+     "url": "https://catalog.onliner.by/smartwatch/garmin/g0100281010"
     }
    ],
    "stats": {
     "overall": {
-     "min": 1400.0,
-     "avg": 1546.67,
-     "max": 1670.0,
+     "min": 1375.08,
+     "avg": 1448.36,
+     "max": 1570.0,
      "count": 3
     },
     "by_source": {
      "Onliner": {
-      "min": 1400.0,
-      "avg": 1546.67,
-      "max": 1670.0,
+      "min": 1375.08,
+      "avg": 1448.36,
+      "max": 1570.0,
       "count": 3
      }
     }
@@ -323,14 +323,14 @@
    "stats": {
     "overall": {
      "min": 259.0,
-     "avg": 283.44,
+     "avg": 287.88,
      "max": 326.0,
      "count": 8
     },
     "by_source": {
      "Onliner": {
       "min": 259.0,
-      "avg": 283.44,
+      "avg": 287.88,
       "max": 326.0,
       "count": 8
      }
@@ -341,29 +341,29 @@
    "variants": [
     {
      "source": "Onliner",
-     "name": "Oakley Meta HSTN S51 OW8002 (F Warm Grey, L Prizm Ruby)",
-     "price": 1740.0,
-     "url": "https://catalog.onliner.by/virtualreality/oakley/ow80028002045122"
-    },
-    {
-     "source": "Onliner",
      "name": "Oakley Meta HSTN S51 OW8002 (F Brown Smoke, L Prizm Deep Water Polarized)",
      "price": 1940.0,
      "url": "https://catalog.onliner.by/virtualreality/oakley/ow80028002065122"
+    },
+    {
+     "source": "Onliner",
+     "name": "Oakley Meta HSTN S51 OW8002 (F Black, L Prizm Black Polarized)",
+     "price": 1940.0,
+     "url": "https://catalog.onliner.by/virtualreality/oakley/ow80028002035122"
     }
    ],
    "stats": {
     "overall": {
-     "min": 1740.0,
-     "avg": 2048.12,
-     "max": 2285.0,
+     "min": 1940.0,
+     "avg": 2102.62,
+     "max": 2281.0,
      "count": 8
     },
     "by_source": {
      "Onliner": {
-      "min": 1740.0,
-      "avg": 2048.12,
-      "max": 2285.0,
+      "min": 1940.0,
+      "avg": 2102.62,
+      "max": 2281.0,
       "count": 8
      }
     }
@@ -390,32 +390,6 @@
       "min": 54.97,
       "avg": 54.97,
       "max": 54.97,
-      "count": 1
-     }
-    }
-   }
-  },
-  "9:4": {
-   "variants": [
-    {
-     "source": "Onliner",
-     "name": "Bros Липкий пояс для деревьев 385 (5 м)",
-     "price": 20.0,
-     "url": "https://catalog.onliner.by/insect_protect/bros/3855bros"
-    }
-   ],
-   "stats": {
-    "overall": {
-     "min": 20.0,
-     "avg": 20.0,
-     "max": 20.0,
-     "count": 1
-    },
-    "by_source": {
-     "Onliner": {
-      "min": 20.0,
-      "avg": 20.0,
-      "max": 20.0,
       "count": 1
      }
     }
@@ -465,15 +439,15 @@
    "stats": {
     "overall": {
      "min": 19.0,
-     "avg": 32.0,
-     "max": 42.0,
+     "avg": 32.12,
+     "max": 42.5,
      "count": 4
     },
     "by_source": {
      "Onliner": {
       "min": 19.0,
-      "avg": 32.0,
-      "max": 42.0,
+      "avg": 32.12,
+      "max": 42.5,
       "count": 4
      }
     }
