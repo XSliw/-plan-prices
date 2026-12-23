@@ -1,5 +1,5 @@
 {
- "updated": "22.12.2026 14:00",
+ "updated": "23.12.2026 14:10",
  "prices": {
   "1:0": {
    "variants": [
@@ -45,16 +45,16 @@
    "stats": {
     "overall": {
      "min": 1400.0,
-     "avg": 1546.67,
-     "max": 1670.0,
-     "count": 3
+     "avg": 1485.0,
+     "max": 1570.0,
+     "count": 2
     },
     "by_source": {
      "Onliner": {
       "min": 1400.0,
-      "avg": 1546.67,
-      "max": 1670.0,
-      "count": 3
+      "avg": 1485.0,
+      "max": 1570.0,
+      "count": 2
      }
     }
    }
@@ -63,9 +63,9 @@
    "variants": [
     {
      "source": "Onliner",
-     "name": "Garmin Forerunner 965 (черный/серый)",
+     "name": "Garmin Forerunner 965 (черный/желтый)",
      "price": 1990.0,
-     "url": "https://catalog.onliner.by/smartwatch/garmin/gmfr965bkgr"
+     "url": "https://catalog.onliner.by/smartwatch/garmin/gmfr965bky"
     },
     {
      "source": "Onliner",
@@ -77,15 +77,15 @@
    "stats": {
     "overall": {
      "min": 1990.0,
-     "avg": 1990.0,
-     "max": 1990.0,
+     "avg": 2000.84,
+     "max": 2022.52,
      "count": 3
     },
     "by_source": {
      "Onliner": {
       "min": 1990.0,
-      "avg": 1990.0,
-      "max": 1990.0,
+      "avg": 2000.84,
+      "max": 2022.52,
       "count": 3
      }
     }
@@ -101,9 +101,9 @@
     },
     {
      "source": "Onliner",
-     "name": "Polar Vantage V3 (серебристый, с синим силиконовым ремешком)",
+     "name": "Polar Vantage V3 (серебристый, с серым силиконовым ремешком)",
      "price": 2259.72,
-     "url": "https://catalog.onliner.by/smartwatch/polarelectro/vantagev3bl"
+     "url": "https://catalog.onliner.by/smartwatch/polarelectro/vantagev3gr"
     }
    ],
    "stats": {
@@ -128,29 +128,23 @@
     {
      "source": "Onliner",
      "name": "Garmin Fenix 7 Pro Solar (сланцево-серый/черный)",
-     "price": 2779.61,
+     "price": 2805.26,
      "url": "https://catalog.onliner.by/smartwatch/garmin/0100277801"
-    },
-    {
-     "source": "Onliner",
-     "name": "Garmin Fenix 7 Pro Sapphire Solar (карбоново-серый титан/черный)",
-     "price": 2780.0,
-     "url": "https://catalog.onliner.by/smartwatch/garmin/g0100277711"
     }
    ],
    "stats": {
     "overall": {
-     "min": 2779.61,
-     "avg": 3277.4,
-     "max": 3850.0,
-     "count": 4
+     "min": 2805.26,
+     "avg": 2805.26,
+     "max": 2805.26,
+     "count": 1
     },
     "by_source": {
      "Onliner": {
-      "min": 2779.61,
-      "avg": 3277.4,
-      "max": 3850.0,
-      "count": 4
+      "min": 2805.26,
+      "avg": 2805.26,
+      "max": 2805.26,
+      "count": 1
      }
     }
    }
@@ -212,28 +206,28 @@
     {
      "source": "Onliner",
      "name": "Garmin Tacx NEO 2T with Zwift Cog and Click",
-     "price": 5999.0,
+     "price": 5000.0,
      "url": "https://catalog.onliner.by/velosimulator/garmin/0100479160"
     },
     {
      "source": "Onliner",
      "name": "Tacx Neo 2T Smart Trainer",
-     "price": 5999.0,
+     "price": 5000.0,
      "url": "https://catalog.onliner.by/velosimulator/tacx/t287561"
     }
    ],
    "stats": {
     "overall": {
-     "min": 5999.0,
-     "avg": 5999.0,
-     "max": 5999.0,
+     "min": 5000.0,
+     "avg": 5000.0,
+     "max": 5000.0,
      "count": 2
     },
     "by_source": {
      "Onliner": {
-      "min": 5999.0,
-      "avg": 5999.0,
-      "max": 5999.0,
+      "min": 5000.0,
+      "avg": 5000.0,
+      "max": 5000.0,
       "count": 2
      }
     }
@@ -367,15 +361,15 @@
    "stats": {
     "overall": {
      "min": 1940.0,
-     "avg": 2102.62,
-     "max": 2281.0,
+     "avg": 2101.38,
+     "max": 2271.0,
      "count": 8
     },
     "by_source": {
      "Onliner": {
       "min": 1940.0,
-      "avg": 2102.62,
-      "max": 2281.0,
+      "avg": 2101.38,
+      "max": 2271.0,
       "count": 8
      }
     }
