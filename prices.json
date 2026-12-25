@@ -1,5 +1,5 @@
 {
- "updated": "24.12.2026 14:11",
+ "updated": "25.12.2026 14:21",
  "prices": {
   "1:0": {
    "variants": [
@@ -45,16 +45,16 @@
    "stats": {
     "overall": {
      "min": 1400.0,
-     "avg": 1546.67,
-     "max": 1670.0,
-     "count": 3
+     "avg": 1485.0,
+     "max": 1570.0,
+     "count": 2
     },
     "by_source": {
      "Onliner": {
       "min": 1400.0,
-      "avg": 1546.67,
-      "max": 1670.0,
-      "count": 3
+      "avg": 1485.0,
+      "max": 1570.0,
+      "count": 2
      }
     }
    }
@@ -63,29 +63,29 @@
    "variants": [
     {
      "source": "Onliner",
-     "name": "Garmin Forerunner 965 (черный/серый)",
-     "price": 1990.0,
-     "url": "https://catalog.onliner.by/smartwatch/garmin/gmfr965bkgr"
-    },
-    {
-     "source": "Onliner",
      "name": "Garmin Forerunner 965 (белый/серый)",
      "price": 1990.0,
      "url": "https://catalog.onliner.by/smartwatch/garmin/gmfr965whtgr"
+    },
+    {
+     "source": "Onliner",
+     "name": "Garmin Forerunner 965 (черный/желтый)",
+     "price": 1990.0,
+     "url": "https://catalog.onliner.by/smartwatch/garmin/gmfr965bky"
     }
    ],
    "stats": {
     "overall": {
      "min": 1990.0,
-     "avg": 1990.0,
-     "max": 1990.0,
+     "avg": 2000.84,
+     "max": 2022.52,
      "count": 3
     },
     "by_source": {
      "Onliner": {
       "min": 1990.0,
-      "avg": 1990.0,
-      "max": 1990.0,
+      "avg": 2000.84,
+      "max": 2022.52,
       "count": 3
      }
     }
@@ -95,29 +95,29 @@
    "variants": [
     {
      "source": "Onliner",
-     "name": "Polar Vantage V3 (черный, с черным силиконовым ремешком)",
-     "price": 2100.0,
-     "url": "https://catalog.onliner.by/smartwatch/polarelectro/vantagev3bk"
-    },
-    {
-     "source": "Onliner",
      "name": "Polar Vantage V3 (серебристый, с серым силиконовым ремешком)",
      "price": 2304.47,
      "url": "https://catalog.onliner.by/smartwatch/polarelectro/vantagev3gr"
+    },
+    {
+     "source": "Onliner",
+     "name": "Polar Vantage V3 (серебристый, с синим силиконовым ремешком)",
+     "price": 2304.47,
+     "url": "https://catalog.onliner.by/smartwatch/polarelectro/vantagev3bl"
     }
    ],
    "stats": {
     "overall": {
-     "min": 2100.0,
-     "avg": 2236.31,
-     "max": 2304.47,
+     "min": 2304.47,
+     "avg": 2344.07,
+     "max": 2423.26,
      "count": 3
     },
     "by_source": {
      "Onliner": {
-      "min": 2100.0,
-      "avg": 2236.31,
-      "max": 2304.47,
+      "min": 2304.47,
+      "avg": 2344.07,
+      "max": 2423.26,
       "count": 3
      }
     }
@@ -127,30 +127,24 @@
    "variants": [
     {
      "source": "Onliner",
-     "name": "Garmin Fenix 7 Pro Sapphire Solar (карбоново-серый титан/черный)",
-     "price": 2780.0,
-     "url": "https://catalog.onliner.by/smartwatch/garmin/g0100277711"
-    },
-    {
-     "source": "Onliner",
      "name": "Garmin Fenix 7 Pro Solar (сланцево-серый/черный)",
-     "price": 2948.17,
+     "price": 1872.71,
      "url": "https://catalog.onliner.by/smartwatch/garmin/0100277801"
     }
    ],
    "stats": {
     "overall": {
-     "min": 2780.0,
-     "avg": 3319.54,
-     "max": 3850.0,
-     "count": 4
+     "min": 1872.71,
+     "avg": 1872.71,
+     "max": 1872.71,
+     "count": 1
     },
     "by_source": {
      "Onliner": {
-      "min": 2780.0,
-      "avg": 3319.54,
-      "max": 3850.0,
-      "count": 4
+      "min": 1872.71,
+      "avg": 1872.71,
+      "max": 1872.71,
+      "count": 1
      }
     }
    }
@@ -270,22 +264,22 @@
     {
      "source": "Onliner",
      "name": "Escada Favero 2108/8P",
-     "price": 708.51,
+     "price": 771.46,
      "url": "https://catalog.onliner.by/luster/escada/escafavero21088p"
     }
    ],
    "stats": {
     "overall": {
-     "min": 708.51,
-     "avg": 708.51,
-     "max": 708.51,
+     "min": 771.46,
+     "avg": 771.46,
+     "max": 771.46,
      "count": 1
     },
     "by_source": {
      "Onliner": {
-      "min": 708.51,
-      "avg": 708.51,
-      "max": 708.51,
+      "min": 771.46,
+      "avg": 771.46,
+      "max": 771.46,
       "count": 1
      }
     }
@@ -296,22 +290,22 @@
     {
      "source": "Onliner",
      "name": "Funko Очень странные дела: Одиннадцать в гидрокостюме 90290",
-     "price": 90.86,
+     "price": 90.9,
      "url": "https://catalog.onliner.by/robots/funko/funk90290"
     }
    ],
    "stats": {
     "overall": {
-     "min": 90.86,
-     "avg": 90.86,
-     "max": 90.86,
+     "min": 90.9,
+     "avg": 90.9,
+     "max": 90.9,
      "count": 1
     },
     "by_source": {
      "Onliner": {
-      "min": 90.86,
-      "avg": 90.86,
-      "max": 90.86,
+      "min": 90.9,
+      "avg": 90.9,
+      "max": 90.9,
       "count": 1
      }
     }
@@ -335,14 +329,14 @@
    "stats": {
     "overall": {
      "min": 259.0,
-     "avg": 278.63,
+     "avg": 277.87,
      "max": 320.0,
      "count": 8
     },
     "by_source": {
      "Onliner": {
       "min": 259.0,
-      "avg": 278.63,
+      "avg": 277.87,
       "max": 320.0,
       "count": 8
      }
@@ -402,6 +396,32 @@
       "min": 54.97,
       "avg": 54.97,
       "max": 54.97,
+      "count": 1
+     }
+    }
+   }
+  },
+  "10:1": {
+   "variants": [
+    {
+     "source": "Onliner",
+     "name": "1WIN Моногидрат (200г, тропический микс)",
+     "price": 28.59,
+     "url": "https://catalog.onliner.by/creatine/1win/1winmono200tm"
+    }
+   ],
+   "stats": {
+    "overall": {
+     "min": 28.59,
+     "avg": 28.59,
+     "max": 28.59,
+     "count": 1
+    },
+    "by_source": {
+     "Onliner": {
+      "min": 28.59,
+      "avg": 28.59,
+      "max": 28.59,
       "count": 1
      }
     }
