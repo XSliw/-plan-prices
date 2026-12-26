@@ -1,5 +1,5 @@
 {
- "updated": "25.12.2026 14:21",
+ "updated": "26.12.2026 13:49",
  "prices": {
   "1:0": {
    "variants": [
@@ -32,28 +32,28 @@
     {
      "source": "Onliner",
      "name": "Garmin Forerunner 265 (черный/пудрово-серый)",
-     "price": 1400.0,
+     "price": 1400.89,
      "url": "https://catalog.onliner.by/smartwatch/garmin/g0100281010"
     },
     {
      "source": "Onliner",
      "name": "Garmin Forerunner 265 (белый камень/синий)",
-     "price": 1570.0,
+     "price": 1450.0,
      "url": "https://catalog.onliner.by/smartwatch/garmin/g0100281011"
     }
    ],
    "stats": {
     "overall": {
-     "min": 1400.0,
-     "avg": 1485.0,
-     "max": 1570.0,
+     "min": 1400.89,
+     "avg": 1425.45,
+     "max": 1450.0,
      "count": 2
     },
     "by_source": {
      "Onliner": {
-      "min": 1400.0,
-      "avg": 1485.0,
-      "max": 1570.0,
+      "min": 1400.89,
+      "avg": 1425.45,
+      "max": 1450.0,
       "count": 2
      }
     }
@@ -95,28 +95,28 @@
    "variants": [
     {
      "source": "Onliner",
-     "name": "Polar Vantage V3 (серебристый, с серым силиконовым ремешком)",
-     "price": 2304.47,
-     "url": "https://catalog.onliner.by/smartwatch/polarelectro/vantagev3gr"
+     "name": "Polar Vantage V3 (серебристый, с синим силиконовым ремешком)",
+     "price": 2298.88,
+     "url": "https://catalog.onliner.by/smartwatch/polarelectro/vantagev3bl"
     },
     {
      "source": "Onliner",
-     "name": "Polar Vantage V3 (серебристый, с синим силиконовым ремешком)",
-     "price": 2304.47,
-     "url": "https://catalog.onliner.by/smartwatch/polarelectro/vantagev3bl"
+     "name": "Polar Vantage V3 (серебристый, с серым силиконовым ремешком)",
+     "price": 2298.88,
+     "url": "https://catalog.onliner.by/smartwatch/polarelectro/vantagev3gr"
     }
    ],
    "stats": {
     "overall": {
-     "min": 2304.47,
-     "avg": 2344.07,
+     "min": 2298.88,
+     "avg": 2340.34,
      "max": 2423.26,
      "count": 3
     },
     "by_source": {
      "Onliner": {
-      "min": 2304.47,
-      "avg": 2344.07,
+      "min": 2298.88,
+      "avg": 2340.34,
       "max": 2423.26,
       "count": 3
      }
@@ -238,22 +238,22 @@
     {
      "source": "Onliner",
      "name": "Garmin Edge 540",
-     "price": 965.0,
+     "price": 948.89,
      "url": "https://catalog.onliner.by/bikecomp/garmin/0100269431"
     }
    ],
    "stats": {
     "overall": {
-     "min": 965.0,
-     "avg": 965.0,
-     "max": 965.0,
+     "min": 948.89,
+     "avg": 948.89,
+     "max": 948.89,
      "count": 1
     },
     "by_source": {
      "Onliner": {
-      "min": 965.0,
-      "avg": 965.0,
-      "max": 965.0,
+      "min": 948.89,
+      "avg": 948.89,
+      "max": 948.89,
       "count": 1
      }
     }
@@ -347,28 +347,28 @@
    "variants": [
     {
      "source": "Onliner",
-     "name": "Oakley Meta HSTN S51 OW8002 (F Black, L Clear)",
-     "price": 1864.0,
-     "url": "https://catalog.onliner.by/virtualreality/oakley/ow80028002075122"
+     "name": "Oakley Meta HSTN S51 OW8002 (F Warm Grey, L Prizm Ruby)",
+     "price": 1740.0,
+     "url": "https://catalog.onliner.by/virtualreality/oakley/ow80028002045122"
     },
     {
      "source": "Onliner",
-     "name": "Oakley Meta HSTN S51 OW8002 (F Brown Smoke, L Prizm Deep Water Polarized)",
-     "price": 1940.0,
-     "url": "https://catalog.onliner.by/virtualreality/oakley/ow80028002065122"
+     "name": "Oakley Meta HSTN S51 OW8002 (F Black, L Clear)",
+     "price": 1864.0,
+     "url": "https://catalog.onliner.by/virtualreality/oakley/ow80028002075122"
     }
    ],
    "stats": {
     "overall": {
-     "min": 1864.0,
-     "avg": 2063.12,
+     "min": 1740.0,
+     "avg": 2023.12,
      "max": 2281.0,
      "count": 8
     },
     "by_source": {
      "Onliner": {
-      "min": 1864.0,
-      "avg": 2063.12,
+      "min": 1740.0,
+      "avg": 2023.12,
       "max": 2281.0,
       "count": 8
      }
@@ -406,22 +406,22 @@
     {
      "source": "Onliner",
      "name": "1WIN Моногидрат (200г, тропический микс)",
-     "price": 28.59,
+     "price": 33.0,
      "url": "https://catalog.onliner.by/creatine/1win/1winmono200tm"
     }
    ],
    "stats": {
     "overall": {
-     "min": 28.59,
-     "avg": 28.59,
-     "max": 28.59,
+     "min": 33.0,
+     "avg": 33.0,
+     "max": 33.0,
      "count": 1
     },
     "by_source": {
      "Onliner": {
-      "min": 28.59,
-      "avg": 28.59,
-      "max": 28.59,
+      "min": 33.0,
+      "avg": 33.0,
+      "max": 33.0,
       "count": 1
      }
     }
