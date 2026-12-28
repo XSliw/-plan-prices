@@ -1,5 +1,5 @@
 {
- "updated": "27.12.2026 13:58",
+ "updated": "28.12.2026 15:48",
  "prices": {
   "1:0": {
    "variants": [
@@ -31,29 +31,29 @@
    "variants": [
     {
      "source": "Onliner",
-     "name": "Garmin Forerunner 265 (черный/пудрово-серый)",
-     "price": 1400.89,
-     "url": "https://catalog.onliner.by/smartwatch/garmin/g0100281010"
-    },
-    {
-     "source": "Onliner",
      "name": "Garmin Forerunner 265 (белый камень/синий)",
      "price": 1450.0,
      "url": "https://catalog.onliner.by/smartwatch/garmin/g0100281011"
+    },
+    {
+     "source": "Onliner",
+     "name": "Garmin Forerunner 265 (черный/пудрово-серый)",
+     "price": 1460.39,
+     "url": "https://catalog.onliner.by/smartwatch/garmin/g0100281010"
     }
    ],
    "stats": {
     "overall": {
-     "min": 1400.89,
-     "avg": 1425.45,
-     "max": 1450.0,
+     "min": 1450.0,
+     "avg": 1455.2,
+     "max": 1460.39,
      "count": 2
     },
     "by_source": {
      "Onliner": {
-      "min": 1400.89,
-      "avg": 1425.45,
-      "max": 1450.0,
+      "min": 1450.0,
+      "avg": 1455.2,
+      "max": 1460.39,
       "count": 2
      }
     }
@@ -238,22 +238,22 @@
     {
      "source": "Onliner",
      "name": "Garmin Edge 540",
-     "price": 948.89,
+     "price": 939.82,
      "url": "https://catalog.onliner.by/bikecomp/garmin/0100269431"
     }
    ],
    "stats": {
     "overall": {
-     "min": 948.89,
-     "avg": 948.89,
-     "max": 948.89,
+     "min": 939.82,
+     "avg": 939.82,
+     "max": 939.82,
      "count": 1
     },
     "by_source": {
      "Onliner": {
-      "min": 948.89,
-      "avg": 948.89,
-      "max": 948.89,
+      "min": 939.82,
+      "avg": 939.82,
+      "max": 939.82,
       "count": 1
      }
     }
@@ -264,22 +264,22 @@
     {
      "source": "Onliner",
      "name": "Escada Favero 2108/8P",
-     "price": 771.46,
+     "price": 771.41,
      "url": "https://catalog.onliner.by/luster/escada/escafavero21088p"
     }
    ],
    "stats": {
     "overall": {
-     "min": 771.46,
-     "avg": 771.46,
-     "max": 771.46,
+     "min": 771.41,
+     "avg": 771.41,
+     "max": 771.41,
      "count": 1
     },
     "by_source": {
      "Onliner": {
-      "min": 771.46,
-      "avg": 771.46,
-      "max": 771.46,
+      "min": 771.41,
+      "avg": 771.41,
+      "max": 771.41,
       "count": 1
      }
     }
@@ -290,22 +290,22 @@
     {
      "source": "Onliner",
      "name": "Funko Очень странные дела: Одиннадцать в гидрокостюме 90290",
-     "price": 90.9,
+     "price": 90.99,
      "url": "https://catalog.onliner.by/robots/funko/funk90290"
     }
    ],
    "stats": {
     "overall": {
-     "min": 90.9,
-     "avg": 90.9,
-     "max": 90.9,
+     "min": 90.99,
+     "avg": 90.99,
+     "max": 90.99,
      "count": 1
     },
     "by_source": {
      "Onliner": {
-      "min": 90.9,
-      "avg": 90.9,
-      "max": 90.9,
+      "min": 90.99,
+      "avg": 90.99,
+      "max": 90.99,
       "count": 1
      }
     }
@@ -329,15 +329,15 @@
    "stats": {
     "overall": {
      "min": 259.0,
-     "avg": 277.99,
-     "max": 321.0,
+     "avg": 280.5,
+     "max": 314.89,
      "count": 8
     },
     "by_source": {
      "Onliner": {
       "min": 259.0,
-      "avg": 277.99,
-      "max": 321.0,
+      "avg": 280.5,
+      "max": 314.89,
       "count": 8
      }
     }
@@ -354,21 +354,21 @@
     {
      "source": "Onliner",
      "name": "Oakley Meta HSTN S51 OW8002 (F Black, L Clear)",
-     "price": 1868.0,
+     "price": 1862.0,
      "url": "https://catalog.onliner.by/virtualreality/oakley/ow80028002075122"
     }
    ],
    "stats": {
     "overall": {
      "min": 1740.0,
-     "avg": 1996.0,
+     "avg": 1995.25,
      "max": 2180.0,
      "count": 8
     },
     "by_source": {
      "Onliner": {
       "min": 1740.0,
-      "avg": 1996.0,
+      "avg": 1995.25,
       "max": 2180.0,
       "count": 8
      }
@@ -396,32 +396,6 @@
       "min": 54.97,
       "avg": 54.97,
       "max": 54.97,
-      "count": 1
-     }
-    }
-   }
-  },
-  "10:1": {
-   "variants": [
-    {
-     "source": "Onliner",
-     "name": "1WIN Моногидрат (200г, тропический микс)",
-     "price": 34.56,
-     "url": "https://catalog.onliner.by/creatine/1win/1winmono200tm"
-    }
-   ],
-   "stats": {
-    "overall": {
-     "min": 34.56,
-     "avg": 34.56,
-     "max": 34.56,
-     "count": 1
-    },
-    "by_source": {
-     "Onliner": {
-      "min": 34.56,
-      "avg": 34.56,
-      "max": 34.56,
       "count": 1
      }
     }
