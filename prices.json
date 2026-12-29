@@ -1,5 +1,5 @@
 {
- "updated": "28.12.2026 15:48",
+ "updated": "29.12.2026 15:00",
  "prices": {
   "1:0": {
    "variants": [
@@ -38,22 +38,22 @@
     {
      "source": "Onliner",
      "name": "Garmin Forerunner 265 (черный/пудрово-серый)",
-     "price": 1460.39,
+     "price": 1490.0,
      "url": "https://catalog.onliner.by/smartwatch/garmin/g0100281010"
     }
    ],
    "stats": {
     "overall": {
      "min": 1450.0,
-     "avg": 1455.2,
-     "max": 1460.39,
+     "avg": 1470.0,
+     "max": 1490.0,
      "count": 2
     },
     "by_source": {
      "Onliner": {
       "min": 1450.0,
-      "avg": 1455.2,
-      "max": 1460.39,
+      "avg": 1470.0,
+      "max": 1490.0,
       "count": 2
      }
     }
@@ -96,29 +96,29 @@
     {
      "source": "Onliner",
      "name": "Polar Vantage V3 (серебристый, с синим силиконовым ремешком)",
-     "price": 2298.88,
+     "price": 2348.69,
      "url": "https://catalog.onliner.by/smartwatch/polarelectro/vantagev3bl"
     },
     {
      "source": "Onliner",
-     "name": "Polar Vantage V3 (серебристый, с серым силиконовым ремешком)",
-     "price": 2298.88,
-     "url": "https://catalog.onliner.by/smartwatch/polarelectro/vantagev3gr"
+     "name": "Polar Vantage V3 (черный, с черным силиконовым ремешком)",
+     "price": 2423.26,
+     "url": "https://catalog.onliner.by/smartwatch/polarelectro/vantagev3bk"
     }
    ],
    "stats": {
     "overall": {
-     "min": 2298.88,
-     "avg": 2340.34,
+     "min": 2348.69,
+     "avg": 2385.98,
      "max": 2423.26,
-     "count": 3
+     "count": 2
     },
     "by_source": {
      "Onliner": {
-      "min": 2298.88,
-      "avg": 2340.34,
+      "min": 2348.69,
+      "avg": 2385.98,
       "max": 2423.26,
-      "count": 3
+      "count": 2
      }
     }
    }
@@ -128,22 +128,22 @@
     {
      "source": "Onliner",
      "name": "Garmin Fenix 7 Pro Solar (сланцево-серый/черный)",
-     "price": 2783.58,
+     "price": 2924.95,
      "url": "https://catalog.onliner.by/smartwatch/garmin/0100277801"
     }
    ],
    "stats": {
     "overall": {
-     "min": 2783.58,
-     "avg": 2783.58,
-     "max": 2783.58,
+     "min": 2924.95,
+     "avg": 2924.95,
+     "max": 2924.95,
      "count": 1
     },
     "by_source": {
      "Onliner": {
-      "min": 2783.58,
-      "avg": 2783.58,
-      "max": 2783.58,
+      "min": 2924.95,
+      "avg": 2924.95,
+      "max": 2924.95,
       "count": 1
      }
     }
@@ -259,58 +259,6 @@
     }
    }
   },
-  "4:5": {
-   "variants": [
-    {
-     "source": "Onliner",
-     "name": "Escada Favero 2108/8P",
-     "price": 771.41,
-     "url": "https://catalog.onliner.by/luster/escada/escafavero21088p"
-    }
-   ],
-   "stats": {
-    "overall": {
-     "min": 771.41,
-     "avg": 771.41,
-     "max": 771.41,
-     "count": 1
-    },
-    "by_source": {
-     "Onliner": {
-      "min": 771.41,
-      "avg": 771.41,
-      "max": 771.41,
-      "count": 1
-     }
-    }
-   }
-  },
-  "5:1": {
-   "variants": [
-    {
-     "source": "Onliner",
-     "name": "Funko Очень странные дела: Одиннадцать в гидрокостюме 90290",
-     "price": 90.99,
-     "url": "https://catalog.onliner.by/robots/funko/funk90290"
-    }
-   ],
-   "stats": {
-    "overall": {
-     "min": 90.99,
-     "avg": 90.99,
-     "max": 90.99,
-     "count": 1
-    },
-    "by_source": {
-     "Onliner": {
-      "min": 90.99,
-      "avg": 90.99,
-      "max": 90.99,
-      "count": 1
-     }
-    }
-   }
-  },
   "7:1": {
    "variants": [
     {
@@ -329,14 +277,14 @@
    "stats": {
     "overall": {
      "min": 259.0,
-     "avg": 280.5,
+     "avg": 282.83,
      "max": 314.89,
      "count": 8
     },
     "by_source": {
      "Onliner": {
       "min": 259.0,
-      "avg": 280.5,
+      "avg": 282.83,
       "max": 314.89,
       "count": 8
      }
@@ -419,15 +367,15 @@
    "stats": {
     "overall": {
      "min": 19.0,
-     "avg": 32.12,
-     "max": 42.5,
+     "avg": 32.0,
+     "max": 42.0,
      "count": 4
     },
     "by_source": {
      "Onliner": {
       "min": 19.0,
-      "avg": 32.12,
-      "max": 42.5,
+      "avg": 32.0,
+      "max": 42.0,
       "count": 4
      }
     }
