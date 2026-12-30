@@ -1,5 +1,5 @@
 {
- "updated": "29.12.2026 15:00",
+ "updated": "30.12.2026 14:32",
  "prices": {
   "1:0": {
    "variants": [
@@ -77,15 +77,15 @@
    "stats": {
     "overall": {
      "min": 1990.0,
-     "avg": 2000.84,
-     "max": 2022.52,
+     "avg": 2093.0,
+     "max": 2299.0,
      "count": 3
     },
     "by_source": {
      "Onliner": {
       "min": 1990.0,
-      "avg": 2000.84,
-      "max": 2022.52,
+      "avg": 2093.0,
+      "max": 2299.0,
       "count": 3
      }
     }
@@ -95,30 +95,24 @@
    "variants": [
     {
      "source": "Onliner",
-     "name": "Polar Vantage V3 (серебристый, с синим силиконовым ремешком)",
-     "price": 2348.69,
-     "url": "https://catalog.onliner.by/smartwatch/polarelectro/vantagev3bl"
-    },
-    {
-     "source": "Onliner",
      "name": "Polar Vantage V3 (черный, с черным силиконовым ремешком)",
-     "price": 2423.26,
+     "price": 2804.7,
      "url": "https://catalog.onliner.by/smartwatch/polarelectro/vantagev3bk"
     }
    ],
    "stats": {
     "overall": {
-     "min": 2348.69,
-     "avg": 2385.98,
-     "max": 2423.26,
-     "count": 2
+     "min": 2804.7,
+     "avg": 2804.7,
+     "max": 2804.7,
+     "count": 1
     },
     "by_source": {
      "Onliner": {
-      "min": 2348.69,
-      "avg": 2385.98,
-      "max": 2423.26,
-      "count": 2
+      "min": 2804.7,
+      "avg": 2804.7,
+      "max": 2804.7,
+      "count": 1
      }
     }
    }
@@ -128,22 +122,22 @@
     {
      "source": "Onliner",
      "name": "Garmin Fenix 7 Pro Solar (сланцево-серый/черный)",
-     "price": 2924.95,
+     "price": 2964.68,
      "url": "https://catalog.onliner.by/smartwatch/garmin/0100277801"
     }
    ],
    "stats": {
     "overall": {
-     "min": 2924.95,
-     "avg": 2924.95,
-     "max": 2924.95,
+     "min": 2964.68,
+     "avg": 2964.68,
+     "max": 2964.68,
      "count": 1
     },
     "by_source": {
      "Onliner": {
-      "min": 2924.95,
-      "avg": 2924.95,
-      "max": 2924.95,
+      "min": 2964.68,
+      "avg": 2964.68,
+      "max": 2964.68,
       "count": 1
      }
     }
@@ -277,15 +271,15 @@
    "stats": {
     "overall": {
      "min": 259.0,
-     "avg": 282.83,
-     "max": 314.89,
+     "avg": 285.75,
+     "max": 327.0,
      "count": 8
     },
     "by_source": {
      "Onliner": {
       "min": 259.0,
-      "avg": 282.83,
-      "max": 314.89,
+      "avg": 285.75,
+      "max": 327.0,
       "count": 8
      }
     }
@@ -302,21 +296,21 @@
     {
      "source": "Onliner",
      "name": "Oakley Meta HSTN S51 OW8002 (F Black, L Clear)",
-     "price": 1862.0,
+     "price": 1867.0,
      "url": "https://catalog.onliner.by/virtualreality/oakley/ow80028002075122"
     }
    ],
    "stats": {
     "overall": {
      "min": 1740.0,
-     "avg": 1995.25,
+     "avg": 1995.88,
      "max": 2180.0,
      "count": 8
     },
     "by_source": {
      "Onliner": {
       "min": 1740.0,
-      "avg": 1995.25,
+      "avg": 1995.88,
       "max": 2180.0,
       "count": 8
      }
