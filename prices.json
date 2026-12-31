@@ -1,5 +1,5 @@
 {
- "updated": "30.12.2026 14:32",
+ "updated": "31.12.2026 14:55",
  "prices": {
   "1:0": {
    "variants": [
@@ -77,15 +77,15 @@
    "stats": {
     "overall": {
      "min": 1990.0,
-     "avg": 2093.0,
-     "max": 2299.0,
+     "avg": 2000.84,
+     "max": 2022.52,
      "count": 3
     },
     "by_source": {
      "Onliner": {
       "min": 1990.0,
-      "avg": 2093.0,
-      "max": 2299.0,
+      "avg": 2000.84,
+      "max": 2022.52,
       "count": 3
      }
     }
@@ -122,22 +122,22 @@
     {
      "source": "Onliner",
      "name": "Garmin Fenix 7 Pro Solar (сланцево-серый/черный)",
-     "price": 2964.68,
+     "price": 2975.65,
      "url": "https://catalog.onliner.by/smartwatch/garmin/0100277801"
     }
    ],
    "stats": {
     "overall": {
-     "min": 2964.68,
-     "avg": 2964.68,
-     "max": 2964.68,
+     "min": 2975.65,
+     "avg": 2975.65,
+     "max": 2975.65,
      "count": 1
     },
     "by_source": {
      "Onliner": {
-      "min": 2964.68,
-      "avg": 2964.68,
-      "max": 2964.68,
+      "min": 2975.65,
+      "avg": 2975.65,
+      "max": 2975.65,
       "count": 1
      }
     }
@@ -199,15 +199,15 @@
    "variants": [
     {
      "source": "Onliner",
-     "name": "Tacx Neo 2T Smart Trainer",
-     "price": 5000.0,
-     "url": "https://catalog.onliner.by/velosimulator/tacx/t287561"
-    },
-    {
-     "source": "Onliner",
      "name": "Garmin Tacx NEO 2T with Zwift Cog and Click",
      "price": 5000.0,
      "url": "https://catalog.onliner.by/velosimulator/garmin/0100479160"
+    },
+    {
+     "source": "Onliner",
+     "name": "Tacx Neo 2T Smart Trainer",
+     "price": 5000.0,
+     "url": "https://catalog.onliner.by/velosimulator/tacx/t287561"
     }
    ],
    "stats": {
@@ -232,22 +232,22 @@
     {
      "source": "Onliner",
      "name": "Garmin Edge 540",
-     "price": 939.82,
+     "price": 942.32,
      "url": "https://catalog.onliner.by/bikecomp/garmin/0100269431"
     }
    ],
    "stats": {
     "overall": {
-     "min": 939.82,
-     "avg": 939.82,
-     "max": 939.82,
+     "min": 942.32,
+     "avg": 942.32,
+     "max": 942.32,
      "count": 1
     },
     "by_source": {
      "Onliner": {
-      "min": 939.82,
-      "avg": 939.82,
-      "max": 939.82,
+      "min": 942.32,
+      "avg": 942.32,
+      "max": 942.32,
       "count": 1
      }
     }
@@ -257,30 +257,30 @@
    "variants": [
     {
      "source": "Onliner",
-     "name": "ARENA Cobra Ultra Swipe Mirror 002507 350",
-     "price": 259.0,
-     "url": "https://catalog.onliner.by/swimming_goods/arenabackpacks/aren002507350"
+     "name": "ARENA Cobra Core Swipe Mirror 003251 550",
+     "price": 219.0,
+     "url": "https://catalog.onliner.by/swimming_goods/arenabackpacks/aren003251550"
     },
     {
      "source": "Onliner",
-     "name": "ARENA Cobra Ultra Swipe Mirror 002507 370",
-     "price": 259.0,
-     "url": "https://catalog.onliner.by/swimming_goods/arenabackpacks/aren002507370"
+     "name": "ARENA Cobra Ultra Swipe 003929 565",
+     "price": 242.0,
+     "url": "https://catalog.onliner.by/swimming_goods/arenabackpacks/aren003929565"
     }
    ],
    "stats": {
     "overall": {
-     "min": 259.0,
-     "avg": 285.75,
-     "max": 327.0,
-     "count": 8
+     "min": 219.0,
+     "avg": 246.67,
+     "max": 259.0,
+     "count": 6
     },
     "by_source": {
      "Onliner": {
-      "min": 259.0,
-      "avg": 285.75,
-      "max": 327.0,
-      "count": 8
+      "min": 219.0,
+      "avg": 246.67,
+      "max": 259.0,
+      "count": 6
      }
     }
    }
@@ -289,28 +289,28 @@
    "variants": [
     {
      "source": "Onliner",
-     "name": "Oakley Meta HSTN S51 OW8002 (F Warm Grey, L Prizm Ruby)",
-     "price": 1740.0,
-     "url": "https://catalog.onliner.by/virtualreality/oakley/ow80028002045122"
+     "name": "Oakley Meta HSTN S51 OW8002 (F Black, L Clear)",
+     "price": 1503.04,
+     "url": "https://catalog.onliner.by/virtualreality/oakley/ow80028002075122"
     },
     {
      "source": "Onliner",
-     "name": "Oakley Meta HSTN S51 OW8002 (F Black, L Clear)",
-     "price": 1867.0,
-     "url": "https://catalog.onliner.by/virtualreality/oakley/ow80028002075122"
+     "name": "Oakley Meta HSTN S51 OW8002 (F Warm Grey, L Prizm Ruby)",
+     "price": 1740.0,
+     "url": "https://catalog.onliner.by/virtualreality/oakley/ow80028002045122"
     }
    ],
    "stats": {
     "overall": {
-     "min": 1740.0,
-     "avg": 1995.88,
+     "min": 1503.04,
+     "avg": 1950.38,
      "max": 2180.0,
      "count": 8
     },
     "by_source": {
      "Onliner": {
-      "min": 1740.0,
-      "avg": 1995.88,
+      "min": 1503.04,
+      "avg": 1950.38,
       "max": 2180.0,
       "count": 8
      }
@@ -361,42 +361,16 @@
    "stats": {
     "overall": {
      "min": 19.0,
-     "avg": 32.0,
-     "max": 42.0,
+     "avg": 32.12,
+     "max": 42.5,
      "count": 4
     },
     "by_source": {
      "Onliner": {
       "min": 19.0,
-      "avg": 32.0,
-      "max": 42.0,
+      "avg": 32.12,
+      "max": 42.5,
       "count": 4
-     }
-    }
-   }
-  },
-  "10:4": {
-   "variants": [
-    {
-     "source": "Onliner",
-     "name": "Zeitun Гель для умывания Lulu Энергетический для тусклой кожи с витамином С и ма",
-     "price": 24.0,
-     "url": "https://catalog.onliner.by/facial_cosmetics/zeitun/lulu200gel"
-    }
-   ],
-   "stats": {
-    "overall": {
-     "min": 24.0,
-     "avg": 24.0,
-     "max": 24.0,
-     "count": 1
-    },
-    "by_source": {
-     "Onliner": {
-      "min": 24.0,
-      "avg": 24.0,
-      "max": 24.0,
-      "count": 1
      }
     }
    }
