@@ -1,5 +1,5 @@
 {
- "updated": "01.01.2027 15:07",
+ "updated": "02.01.2027 14:05",
  "prices": {
   "1:0": {
    "variants": [
@@ -63,15 +63,15 @@
    "variants": [
     {
      "source": "Onliner",
-     "name": "Garmin Forerunner 965 (черный/желтый)",
-     "price": 1990.0,
-     "url": "https://catalog.onliner.by/smartwatch/garmin/gmfr965bky"
-    },
-    {
-     "source": "Onliner",
      "name": "Garmin Forerunner 965 (белый/серый)",
      "price": 1990.0,
      "url": "https://catalog.onliner.by/smartwatch/garmin/gmfr965whtgr"
+    },
+    {
+     "source": "Onliner",
+     "name": "Garmin Forerunner 965 (черный/желтый)",
+     "price": 1990.0,
+     "url": "https://catalog.onliner.by/smartwatch/garmin/gmfr965bky"
     }
    ],
    "stats": {
@@ -96,22 +96,22 @@
     {
      "source": "Onliner",
      "name": "Polar Vantage V3 (черный, с черным силиконовым ремешком)",
-     "price": 2687.46,
+     "price": 2757.78,
      "url": "https://catalog.onliner.by/smartwatch/polarelectro/vantagev3bk"
     }
    ],
    "stats": {
     "overall": {
-     "min": 2687.46,
-     "avg": 2687.46,
-     "max": 2687.46,
+     "min": 2757.78,
+     "avg": 2757.78,
+     "max": 2757.78,
      "count": 1
     },
     "by_source": {
      "Onliner": {
-      "min": 2687.46,
-      "avg": 2687.46,
-      "max": 2687.46,
+      "min": 2757.78,
+      "avg": 2757.78,
+      "max": 2757.78,
       "count": 1
      }
     }
@@ -122,22 +122,22 @@
     {
      "source": "Onliner",
      "name": "Garmin Fenix 7 Pro Solar (сланцево-серый/черный)",
-     "price": 2975.65,
+     "price": 3396.98,
      "url": "https://catalog.onliner.by/smartwatch/garmin/0100277801"
     }
    ],
    "stats": {
     "overall": {
-     "min": 2975.65,
-     "avg": 2975.65,
-     "max": 2975.65,
+     "min": 3396.98,
+     "avg": 3396.98,
+     "max": 3396.98,
      "count": 1
     },
     "by_source": {
      "Onliner": {
-      "min": 2975.65,
-      "avg": 2975.65,
-      "max": 2975.65,
+      "min": 3396.98,
+      "avg": 3396.98,
+      "max": 3396.98,
       "count": 1
      }
     }
